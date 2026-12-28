@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173e35"><meta name="description" content="공식 홈페이지와 지자체 안내로 확인하는 전국 축제·마라톤 달력. 지역, 월, 거리별로 축제와 전국 마라톤 대회를 찾아보세요."><title>축제산책 — 전국 축제·마라톤 달력</title><link rel="stylesheet" href="style.css?v=20261228-r3"><script defer src="data.js?v=20261228-r3"></script><script defer src="app.js?v=20261228-r3"></script></head>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173e35"><meta name="description" content="공식 홈페이지와 지자체 안내로 확인하는 전국 축제·마라톤 달력. 지역, 월, 거리별로 축제와 전국 마라톤 대회를 찾아보세요."><title>축제산책 — 전국 축제·마라톤 달력</title><link rel="stylesheet" href="style.css?v=20261228-r4"><script defer src="data.js?v=20261228-r4"></script><script defer src="app.js?v=20261228-r4"></script></head>
 <body>
 <header><div class="nav"><a class="brand" href="./"><span class="brand-icon">✳</span> 축제산책</a><nav><a class="tools-link" href="etc/">기타 도구</a><a href="#explore" class="nav-active">축제·마라톤</a><button id="savedNav">♡ 관심 일정 <span id="savedCount">0</span></button></nav></div></header>
 <main>
@@ -11,7 +11,7 @@
 <div class="results-bar"><div id="statusTabs" class="status-tabs" aria-label="진행 상태 선택"></div><button id="savedOnly" class="saved-only" aria-pressed="false">♡ 관심 일정만</button></div>
 <div class="result-info"><p id="resultCount" role="status" aria-live="polite"></p><label id="sortWrap" class="sort-wrap">정렬 <select id="sort" aria-label="일정 정렬"><option value="start">개최일 빠른 순</option><option value="registrationEnd">접수 마감일 빠른 순</option><option value="registrationStart">접수 시작일 빠른 순</option></select></label></div>
 <div id="calendarControls" class="calendar-controls" hidden><button id="prevMonth" aria-label="이전 달">←</button><h3 id="calendarTitle"></h3><button id="nextMonth" aria-label="다음 달">→</button></div><div id="results"></div>
-<div class="source-note"><span>ⓘ</span><p><strong>공식 홈페이지에서 한 번 더 확인해주세요.</strong>2027년 축제·마라톤 자료는 2026년 12월 28일 기준입니다. 공식 주최 측 안내, 한국관광공사·문화체육관광부·지자체 자료와 러닝온 등 일정 자료를 비교했습니다. 공식 확인과 2차 자료를 구분하며, 계획·취소·미발표 일정도 표시합니다. 접수 시작일 또는 마감일이 확인되지 않은 경우 미확인으로 표시합니다. 접수 상태는 한국 시간과 확인된 마감 공지를 바탕으로 계산하며 실시간 잔여석과 자동 갱신 기능은 제공하지 않습니다. 상세·출처에서 각 행사의 일정 및 대회 접수 근거를 확인하세요. </p></div>
+<div class="source-note"><span>ⓘ</span><p><strong>공식 홈페이지에서 한 번 더 확인해주세요.</strong>2027년 축제·마라톤 자료는 2026년 12월 28일 기준입니다. 공식 주최 측 안내, 한국관광공사·문화체육관광부·지자체 자료와 러닝온 등 일정 자료를 비교했습니다. 공식 확인과 2차 자료를 구분하며, 계획·취소·미발표 일정도 표시합니다. 전국문화축제표준데이터의 2026년 기록으로 추가된 축제는 2027년 개최 여부 및 날짜가 아직 확인되지 않은 관심 축제입니다. 전년도 개최 기록은 참고용이며, 일정 미정 탭의 연간 목록에서 확인할 수 있습니다. 접수 시작일 또는 마감일이 확인되지 않은 경우 미확인으로 표시합니다. 접수 상태는 한국 시간과 확인된 마감 공지를 바탕으로 계산하며 실시간 잔여석과 자동 갱신 기능은 제공하지 않습니다. 상세·출처에서 각 행사의 일정 및 대회 접수 근거를 확인하세요. </p></div>
 </section></main>
 <footer><a class="brand" href="./"><span class="brand-icon">✳</span> 축제산책</a><p>전국의 즐거운 순간을 모읍니다.</p><span>© 2026 KM Ltd. All rights reserved.</span></footer>
 <dialog id="detail"><button class="close" id="closeDetail" aria-label="상세 닫기">×</button><div id="detailContent"></div></dialog><div id="toast" role="status"></div>
